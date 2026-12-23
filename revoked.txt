@@ -1,3 +1,4 @@
 # MNN VI Launcher — Online HWID Revoke List
 # อัปโหลดไฟล์นี้ขึ้น GitHub (dawdwpixel/mnn-vi-releases/main/revoked.txt) เพื่อระงับสิทธิ์ HWID ที่ย้ายเครื่อง/ถูกแบน
 
+MNN-0FBD-E5CC-DF4C-1D67-64BF # UID:372782515653574656 | ID:372782515653574656 (ย้ายเครื่องไป -> MNN-B0E0-BE37-34D2-8AC8-58B5)
